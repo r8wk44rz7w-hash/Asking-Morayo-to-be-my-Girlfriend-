@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Morayo ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3, #ff9a9e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 90%;
+  max-width: 430px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 32px 24px;
+  background: rgba(255,255,255,0.97);
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  position: relative;
+  z-index: 5;
+}
+
+.card::-webkit-scrollbar {
+  display: none;
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat 1.2s infinite;
+}
+
+h1 {
+  color: #ff3f68;
+  font-size: 32px;
+}
+
+p {
+  color: #444;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.question {
+  margin-top: 25px;
+  color: #ff3f68;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 15px 27px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff3f68;
+  color: white;
+  box-shadow: 0 8px 20px rgba(255,63,104,0.3);
+}
+
+#no {
+  background: #eee;
+  color: #666;
+}
+
+#success {
+  display: none;
+}
+
+.success-text {
+  color: #ff3f68;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.signature {
+  margin-top: 25px;
+  font-size: 18px;
+  font-style: italic;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -50px;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatUp 6s linear forwards;
+}
+
+@keyframes beat {
+  0%,100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div id="proposal">
+
+    <div class="heart">❤️</div>
+
+    <h1>Morayo...</h1>
+
+    <p>
+      There's something I've been wanting to tell you. ❤️
+    </p>
+
+    <p>
+      We've been talking for a while now, and honestly,
+      getting to know you has become one of my favorite
+      parts of my days.
+    </p>
+
+    <p>
+      Somewhere along the way, you became more than
+      just someone I talk to. You became someone
+      I genuinely care about.
+    </p>
+
+    <p>
+      I love you so much, Morayo, and I truly believe
+      you deserve the very best.
+    </p>
+
+    <p>
+      I may not be perfect, but if you give me the chance,
+      I'll do my best to give you love, honesty, respect,
+      happiness, and beautiful memories.
+    </p>
+
+    <p>
+      I want to laugh with you, support you, annoy you
+      sometimes 😂, and be someone you can always count on.
+    </p>
+
+    <div class="question">
+      Morayo... ❤️
+      <br><br>
+      Will you be my girlfriend?
+    </div>
+
+    <div class="buttons">
+      <button id="yes">YES ❤️</button>
+      <button id="no">No 😭</button>
+    </div>
+
+  </div>
+
+
+  <div id="success">
+
+    <div style="font-size:60px;">🥹❤️</div>
+
+    <h1>YOU SAID YES! 😭❤️</h1>
+
+    <p class="success-text">
+      Morayo, you have absolutely no idea
+      how happy you just made me.
+    </p>
+
+    <p>
+      Thank you for choosing me. ❤️
+    </p>
+
+    <p>
+      I promise to cherish what we have,
+      support you, make you laugh, and always
+      remind you how special you are.
+    </p>
+
+    <p>
+      Here's to us. ❤️🥹
+    </p>
+
+    <div class="signature">
+      With all my heart,<br>
+      <strong>Damilare ❤️</strong>
+    </div>
+
+  </div>
+
+</div>
+
+
+<script>
+
+/*
+=========================================
+WEB3FORMS
+=========================================
+
+PASTE YOUR NEW WEB3FORMS KEY BETWEEN
+THE QUOTATION MARKS BELOW.
+
+Do NOT remove the quotation marks.
+*/
+
+const ACCESS_KEY = "PASTE_YOUR_KEY_HERE";
+
+
+const yes = document.getElementById("yes");
+const no = document.getElementById("no");
+
+
+
+/*
+=========================================
+YES BUTTON
+=========================================
+*/
+
+yes.addEventListener("click", async function() {
+
+  /*
+  The page changes immediately.
+  So even if the email service has a problem,
+  the proposal itself will still work.
+  */
+
+  document.getElementById("proposal").style.display = "none";
+  document.getElementById("success").style.display = "block";
+
+  for (let i = 0; i < 50; i++) {
+    setTimeout(createHeart, i * 60);
+  }
+
+
+  /*
+  Send notification to your email
+  */
+
+  const formData = {
+    access_key:"06fa932c-317d-4ce9-9aa4-9e8c880134e9",
+    subject: "❤️ MORAYO SAID YES! ❤️",
+    from_name: "Damilare's Proposal",
+    name: "Morayo",
+    message:
+      "MORAYO SAID YES! ❤️🥹\n\n" +
+      "Morayo just accepted Damilare's girlfriend request."
+  };
+
+
+  try {
+
+    const response = await fetch(
+      "https://api.web3forms.com/submit",
+      {
+        method: "POST",
+
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+
+        body: JSON.stringify(formData)
+      }
+    );
+
+    const result = await response.json();
+
+    if (!result.success) {
+      console.log("Email notification was not sent.");
+    } else {
+      console.log("YES notification sent successfully ❤️");
+    }
+
+  } catch (error) {
+
+    console.log("Email notification error:", error);
+
+  }
+
+});
+
+
+
+/*
+=========================================
+NO BUTTON
+=========================================
+*/
+
+no.addEventListener("mouseover", function() {
+
+  const x = Math.random() * 180 - 90;
+  const y = Math.random() * 120 - 60;
+
+  no.style.transform =
+    `translate(${x}px, ${y}px)`;
+
+});
+
+
+no.addEventListener("click", function() {
+
+  no.innerText = "Are you sure? 🥺";
+
+  setTimeout(function() {
+    no.innerText = "No 😭";
+  }, 1500);
+
+});
+
+
+
+/*
+=========================================
+FLOATING HEARTS
+=========================================
+*/
+
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.className = "floating-heart";
+
+  const hearts = [
+    "❤️",
+    "💕",
+    "💗",
+    "💖",
+    "💘",
+    "🥰"
+  ];
+
+  heart.innerText =
+    hearts[Math.floor(Math.random() * hearts.length)];
+
+  heart.style.left =
+    Math.random() * 100 + "vw";
+
+  heart.style.fontSize =
+    (18 + Math.random() * 25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(function() {
+    heart.remove();
+  }, 6000);
+}
+
+
+setInterval(createHeart, 1200);
+
+</script>
+
+</body>
+</html>
